@@ -23,7 +23,7 @@
   "samples": [
           {
             "displayName": "Sample",
-            "description": "Ready-to-play SampleScene with BugReporter, DevConsoleController, and bundled IBugContextProvider and command sample scripts.",
+            "description": "Ready-to-play DeveloperDiagnosticsSample.unity with BugReporter, DevConsoleController, and bundled IBugContextProvider and command sample scripts.",
             "path": "Samples~/Sample"
           }
         ]

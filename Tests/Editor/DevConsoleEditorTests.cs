@@ -32,7 +32,7 @@ namespace Diagnostics.Tests
 #if UNITY_6000_3_OR_NEWER
             var all = Object.FindObjectsByType<DevConsoleController>(FindObjectsInactive.Include);
 #else
-            var all = Object.FindObjectsByType<DevConsoleController>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            var all = Object.FindObjectsByType<DevConsoleController>(FindObjectsInactive.Include);
 #endif
             Assert.That(all.Length, Is.EqualTo(1));
         }
